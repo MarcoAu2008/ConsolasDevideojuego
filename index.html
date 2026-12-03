@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consolas de videojuegos</title>
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body>
+    <main class="container">
+        <h1 class="titulo">Consolas de videojuegos</h1>
+        <p class="subtitulo">El propositos de esta pagina es ayudar al usuario en darle datos relevantes sobre la prosible consola que desea comprar, brindando desde detalles tecnicos, accesibles como de entretenimiento y jugables.</p>
+
+        <table class="tabla">
+            <thead>
+                <tr>
+                    <th scope="col">Xbox</th>
+                    <th scope="col">PlayStation</th>
+                    <th scope="col">Nintendo</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>
+                        <button class="logo-btn" data-consola="xbox" aria-label="Ver información de Xbox">
+                            <img src="xbox.png" alt="Logo de Xbox">
+                            <span class="nombre">Xbox</span>
+                        </button>
+                    </td>
+                    <td>
+                        <button class="logo-btn" data-consola="playstation" aria-label="Ver información de PlayStation">
+                            <img src="playstation.png" alt="Logo de PlayStation">
+                            <span class="nombre">PlayStation</span>
+                        </button>
+                    </td>
+                    <td>
+                        <button class="logo-btn" data-consola="nintendo" aria-label="Ver información de Nintendo">
+                            <img src="nintendo.png" alt="Logo de Nintendo">
+                            <span class="nombre">Nintendo</span>
+                        </button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+    <div class="overlay" id="overlay" hidden>
+        <div class="card" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+            <button class="cerrar" id="cerrar" aria-label="Cerrar">&times;</button>
+            <img class="modal-logo" id="modal-logo" src="" alt="">
+            <h2 id="modal-titulo"></h2>
+            <p id="modal-desc"></p>
+            <ul id="modal-datos"></ul>
+        </div>
+    </div>
+
+    <main class="container1">
+      <p> Cada consola de videojuegos cuenta con diferentes apartados que las vuelven unicas o iconicas, por ende destacan en algunos apartados mas que las otras. Por lo tanto se enseñarán los pros y contras de cada una de ellas.</p>
+    </main>
+
+
+<main class="consolas">
+
+  <section class="galeria consola consola--xbox" aria-labelledby="titulo-xbox">
+    <header class="consola-cabecera">
+      <img class="consola-logo" src="xbox.png" alt="">
+      <h2 id="titulo-xbox">Xbox</h2>
+    </header>
+
+    <div class="visor" aria-roledescription="carrusel" aria-label="Galería de Xbox">
+      <div class="pista">
+<div class="slide"><img alt="Xbox original (2001) con su control" src="xbox_prime.png"></div>
+<div class="slide"><img alt="Xbox One X con su control" src="xbox_360.png"></div>
+<div class="slide"><img alt="Xbox Series X con su control" src="xbox_one.png"></div>
+      </div>
+      <div class="puntos" aria-hidden="true"></div>
+    </div>
+
+    <div class="zona-boton">
+      <button class="boton-flecha" data-nombre="Xbox" aria-expanded="false" aria-controls="panel-xbox" aria-label="Ver pros y contras de Xbox">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
+    </div>
+
+    <div class="panel" id="panel-xbox">
+      <div class="panel-interior">
+        <div class="panel-contenido">
+          <div class="columna">
+            <h3>Pros</h3>
+            <ul class="lista lista--pros">
+              <li>Game Pass: muchos juegos por una suscripción mensual</li>
+              <li>Retrocompatibilidad con juegos de generaciones anteriores</li>
+              <li>Series S, una opción de entrada más económica</li>
+              <li>Juego en la nube y buena integración con PC</li>
+            </ul>
+          </div>
+          <div class="columna">
+            <h3>Contras</h3>
+            <ul class="lista lista--contras">
+              <li>Menos exclusivos que sus rivales</li>
+              <li>Series S con almacenamiento y potencia limitados</li>
+              <li>Las tarjetas de expansión de almacenamiento son costosas</li>
+              <li>Menor presencia en algunos mercados, como Japón</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="galeria consola consola--playstation" aria-labelledby="titulo-playstation">
+    <header class="consola-cabecera">
+      <img class="consola-logo" src="playstation.png" alt="">
+      <h2 id="titulo-playstation">PlayStation</h2>
+    </header>
+
+    <div class="visor" aria-roledescription="carrusel" aria-label="Galería de PlayStation">
+      <div class="pista">
+<div class="slide"><img alt="PlayStation 3, modelo original y Slim" src="ps1.png"></div>
+<div class="slide"><img alt="PlayStation 4 Pro con su control" src="ps2.png"></div>
+<div class="slide"><img alt="PlayStation 5 con control DualSense" src="ps4.png"></div>      </div>
+      <div class="puntos" aria-hidden="true"></div>
+    </div>
+
+    <div class="zona-boton">
+      <button class="boton-flecha" data-nombre="PlayStation" aria-expanded="false" aria-controls="panel-playstation" aria-label="Ver pros y contras de PlayStation">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
+    </div>
+
+    <div class="panel" id="panel-playstation">
+      <div class="panel-interior">
+        <div class="panel-contenido">
+          <div class="columna">
+            <h3>Pros</h3>
+            <ul class="lista lista--pros">
+              <li>Exclusivos con historias destacables y jugabilidad inmersiva </li>
+              <li>Control DualSense con vibración háptica y gatillos adaptativos</li>
+              <li>Actualizaciones mensuales en servicios y software</li>
+              <li>Compatible con realidad virtual mediante PS VR2</li>
+            </ul>
+          </div>
+          <div class="columna">
+            <h3>Contras</h3>
+            <ul class="lista lista--contras">
+              <li>Dehar atras el formato fisico y problemas en la comunidad de sus jugadores</li>
+              <li>Necesidad de playstation plus para jugar en linea</li>
+              <li>Dependiendo de la version de playstation 5 el almacenamiento suele ser insuficiente</li>
+              <li>Los accesorios, como PS VR2, son costosos</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="galeria consola consola--nintendo" aria-labelledby="titulo-nintendo">
+    <header class="consola-cabecera">
+      <img class="consola-logo" src="nintendo.png" alt="">
+      <h2 id="titulo-nintendo">Nintendo</h2>
+    </header>
+
+    <div class="visor" aria-roledescription="carrusel" aria-label="Galería de Nintendo">
+      <div class="pista">
+<div class="slide"><img alt="Nintendo gameboy" src="clasico.png"></div>
+<div class="slide"><img alt="Nintendo" src="game_cub.png"></div>
+<div class="slide"><img alt="Nintendo Switch con Joy-Con y base" src="nintendo_switch.png"></div>      </div>
+      <div class="puntos" aria-hidden="true"></div>
+    </div>
+
+    <div class="zona-boton">
+      <button class="boton-flecha" data-nombre="Nintendo" aria-expanded="false" aria-controls="panel-nintendo" aria-label="Ver pros y contras de Nintendo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
+    </div>
+
+    <div class="panel" id="panel-nintendo">
+      <div class="panel-interior">
+        <div class="panel-contenido">
+          <div class="columna">
+            <h3>Pros</h3>
+            <ul class="lista lista--pros">
+              <li>Consola híbrida: se juega en la TV o en modo portátil</li>
+              <li>Juegos pensados para toda la familia</li>
+              <li>Franquicias exclusivas como Mario, Zelda y Pokémon</li>
+              <li>Muy buena para jugar en compañía</li>
+            </ul>
+          </div>
+          <div class="columna">
+            <h3>Contras</h3>
+            <ul class="lista lista--contras">
+              <li>Menos potencia gráfica que Xbox y PlayStation</li>
+              <li>Pocos juegos de terceros muy exigentes</li>
+              <li>Sus juegos casi nunca bajan de precio</li>
+              <li>Servicio en línea más básico</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
+
